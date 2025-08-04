@@ -1,0 +1,4 @@
+Gopi Python
+django oddo
+java Springboot
+hadoop bigdata Analytics

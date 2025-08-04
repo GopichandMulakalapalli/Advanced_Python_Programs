@@ -1,0 +1,6 @@
+fiobj=open("myfile.txt","a")
+print(fiobj)
+print("File is Opened")
+fiobj.write("\nhadoop bigdata Analytics")
+fiobj.close()
+print("File is Closed")

@@ -1,0 +1,6 @@
+fiobj=open("myfile.txt","w")
+print(fiobj)
+print("File is opened")
+fiobj.write("Gopi Python\ndjango oddo\njava Springboot")
+fiobj.close()
+print("File is Closed")

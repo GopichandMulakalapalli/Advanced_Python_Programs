@@ -1,0 +1,10 @@
+fiobj=open("myfile.txt")
+print(fiobj)
+print("File is Opened")
+data=fiobj.readlines()
+print(type(data))
+print(data)
+for p in data:
+    print(p,end=" ")
+fiobj.close()
+print("File is Closed")

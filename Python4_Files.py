@@ -1,0 +1,7 @@
+fiobj=open("myfile.txt","r")
+print(fiobj)
+print("File is Opened")
+data=fiobj.read()
+print(data)
+fiobj.close()
+print("File is Closed")
